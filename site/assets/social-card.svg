@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Rakesh Agarwal, CMA</title>
+  <desc id="desc">Finance and commercial advisory profile card for Rakesh Agarwal, CMA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#082f37"/>
+      <stop offset="0.58" stop-color="#0d444e"/>
+      <stop offset="1" stop-color="#2f7d63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="15%" r="70%">
+      <stop offset="0" stop-color="#c49a4a" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c49a4a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g opacity="0.14">
+    <path d="M80 500H1120" stroke="#ffffff" stroke-width="1"/>
+    <path d="M80 430H1120" stroke="#ffffff" stroke-width="1"/>
+    <path d="M80 360H1120" stroke="#ffffff" stroke-width="1"/>
+    <path d="M80 290H1120" stroke="#ffffff" stroke-width="1"/>
+    <path d="M80 220H1120" stroke="#ffffff" stroke-width="1"/>
+    <path d="M80 150H1120" stroke="#ffffff" stroke-width="1"/>
+  </g>
+  <circle cx="980" cy="160" r="88" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="980" cy="160" r="48" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2"/>
+  <text x="92" y="122" fill="#d7efe5" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="5">
+    FINANCE AND COMMERCIAL ADVISORY
+  </text>
+  <text x="90" y="284" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="900">
+    Rakesh Agarwal, CMA
+  </text>
+  <text x="94" y="356" fill="#d7efe5" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="650">
+    Board-level finance, cost accounting, SAP ERP, taxation, and controls.
+  </text>
+  <text x="94" y="492" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="850">
+    40+ years across infrastructure, AMUL, NTPC, and EPC operations.
+  </text>
+</svg>
